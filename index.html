@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ahirwar Laptop - Best Laptops & Repair Service | 📞 9522937758</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            line-height: 1.6;
+            color: #333;
+        }
+
+        /* Header */
+        header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 1rem 0;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        nav {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 2rem;
+        }
+
+        .logo {
+            font-size: 1.8rem;
+            font-weight: bold;
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+        }
+
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            transition: opacity 0.3s;
+        }
+
+        .nav-links a:hover {
+            opacity: 0.8;
+        }
+
+        .social-buttons {
+            display: flex;
+            gap: 0.5rem;
+        }
+
+        .phone-number, .whatsapp-btn, .insta-btn {
+            padding: 0.6rem 1.2rem;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 0.9rem;
+            transition: all 0.3s;
+            display: flex;
+            align-items: center;
+            gap: 0.3rem;
+        }
+
+        .phone-number {
+            background: #ff6b6b;
+            color: white;
+        }
+
+        .whatsapp-btn {
+            background: #25D366;
+            color: white;
+        }
+
+        .insta-btn {
+            background: linear-gradient(45deg, #f09433 0%,#e6683c 25%,#dc2743 50%,#cc2366 75%,#bc1888 100%);
+            color: white;
+        }
+
+        .phone-number:hover, .whatsapp-btn:hover, .insta-btn:hover {
+            transform: translateY(-2px);
+            opacity: 0.9;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600"><rect fill="%23667eea" width="1200" height="600"/><circle fill="%23ff6b6b" opacity="0.3" cx="300" cy="200" r="150"/><circle fill="%23764ba2" opacity="0.3" cx="900" cy="400" r="120"/></svg>');
+            background-size: cover;
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+            margin-top: 70px;
+        }
+
+        .hero-content h1 {
+            font-size: 3.5rem;
+            margin-bottom: 1rem;
+            animation: fadeInUp 1s ease;
+        }
+
+        .hero-content p {
+            font-size: 1.3rem;
+            margin-bottom: 2rem;
+            animation: fadeInUp 1s ease 0.2s both;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Services Section */
+        .services {
+            padding: 5rem 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 3rem;
+            color: #333;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .service-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            text-align: center;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+        }
+
+        .service-icon {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+
+        /* Products Section */
+        .products {
+            background: #f8f9fa;
+            padding: 5rem 2rem;
+        }
+
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            max-width: 1200px;
+            margin: 3rem auto 0;
+        }
+
+        .product-card {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+
+        .product-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .product-img {
+            height: 200px;
+            background: linear-gradient(45deg, #667eea, #764ba2);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 4rem;
+            color: white;
+        }
+
+        .product-info {
+            padding: 1.5rem;
+        }
+
+        .product-price {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: #ff6b6b;
+            margin: 0.5rem 0;
+        }
+
+        /* Contact Section */
+        .contact {
+            padding: 5rem 2rem;
+            max-width: 800px;
+            margin: 0 auto;
+            text-align: center;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border-radius: 20px;
+            margin: 2rem;
+        }
+
+        .contact h2 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .contact-info {
+            background: rgba(255,255,255,0.1);
+            padding: 2rem;
+            border-radius: 15px;
+            margin-bottom: 2rem;
+            font-size: 1.2rem;
+        }
+
+        .contact-phone {
+            font-size: 2rem;
+            font-weight: bold;
+            color: #ff6b6b;
+            margin: 1rem 0;
+            display: block;
+        }
+
+        .social-links {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            margin: 2rem 0;
+            flex-wrap: wrap;
+        }
+
+        /* Floating WhatsApp Button */
+        .whatsapp-float {
+            position: fixed;
+            width: 60px;
+            height: 60px;
+            bottom: 40px;
+            right: 40px;
+            background: #25D366;
+            color: #FFF;
+            border-radius: 50px;
+            text-align: center;
+            font-size: 30px;
+            box-shadow: 2px 2px 3px #999;
+            z-index: 100;
+            animation: whatsapp-bounce 2s infinite;
+        }
+
+        .whatsapp-float:hover {
+            background: #128C7E;
+            transform: scale(1.1);
+        }
+
+        @keyframes whatsapp-bounce {
+            0%, 20%, 50%, 80%, 100% { transform: translateY(0); }
+            40% { transform: translateY(-10px); }
+            60% { transform: translateY(-5px); }
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+            }
+            
+            .hero-content h1 {
+                font-size: 2.5rem;
+            }
+            
+            .hero-buttons {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .contact-phone {
+                font-size: 1.5rem;
+            }
+            
+            .whatsapp-float {
+                width: 55px;
+                height: 55px;
+                bottom: 20px;
+                right: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <nav>
+            <div class="logo">🚀 Ahirwar Laptop</div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#products">Products</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="social-buttons">
+                <a href="tel:+919522937758" class="phone-number">📞</a>
+                <a href="https://whatsapp.com/channel/0029Vb7OfVi11ulIUYhVAe1s" class="whatsapp-btn" target="_blank">💬</a>
+                <a href="https://www.instagram.com/ahirwarl.aptop?igsh=a2lhdmg4bHQ1MjJn" class="insta-btn" target="_blank">📸</a>
+            </div>
+            <div class="mobile-menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Best Laptop Solutions</h1>
+            <p>Premium laptops, expert repairs & unbeatable service. Your trusted laptop partner!</p>
+            <div class="hero-buttons">
+                <a href="tel:+919522937758" class="cta-btn" style="background: #ff6b6b; padding: 1rem 2rem; font-size: 1.2rem; color: white; text-decoration: none; border-radius: 30px;">📞 Call: 9522937758</a>
+                <a href="https://whatsapp.com/channel/0029Vb7OfVi11ulIUYhVAe1s" class="cta-btn" style="background: #25D366; padding: 1rem 2rem; font-size: 1.2rem; color: white; text-decoration: none; border-radius: 30px;" target="_blank">💬 Join WhatsApp Channel</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <h2 class="section-title">Our Services</h2>
+        <div class="services-grid">
+            <div class="service-card">
+                <div class="service-icon">💻</div>
+                <h3>Laptop Repair</h3>
+                <p>Expert repair for all brands. Screen replacement, battery issues, hardware & software fixes.</p>
+                <div style="margin-top: 1rem;">
+                    <a href="tel:+919522937758" style="color: #667eea; font-weight: bold; margin-right: 1rem;">📞 9522937758</a>
+                    <a href="https://whatsapp.com/channel/0029Vb7OfVi11ulIUYhVAe1s" style="color: #25D366; font-weight: bold;" target="_blank">💬 WhatsApp</a>
+                </div>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">🛒</div>
+                <h3>New Laptops</h3>
+                <p>Latest models from Dell, HP, Lenovo, Apple & more. Best prices guaranteed!</p>
+                <div style="margin-top: 1rem;">
+                    <a href="tel:+919522937758" style="color: #667eea; font-weight: bold; margin-right: 1rem;">📞 9522937758</a>
+                    <a href="https://whatsapp.com/channel/0029Vb7OfVi11ulIUYhVAe1s" style="color: #25D366; font-weight: bold;" target="_blank">💬 WhatsApp</a>
+                </div>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">🔧</div>
+                <h3>Upgrades</h3>
+                <p>RAM upgrades, SSD installation, cleaning & maintenance services.</p>
+                <div style="margin-top: 1rem;">
+                    <a href="tel:+919522937758" style="color: #667eea; font-weight: bold; margin-right: 1rem;">📞 9522937758</a>
+                    <a href="https://whatsapp.com/channel/0029Vb7OfVi11ulIUYhVAe1s" style="color: #25D366; font-weight: bold;" target="_blank">💬 WhatsApp</a>
+                </div>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">📱</div>
+                <h3>Accessories</h3>
+                <p>Chargers, bags, keyboards, mice & all laptop accessories available.</p>
+                <div style="margin-top: 1rem;">
+                    <a href="tel:+919522937758" style="color: #667eea; font-weight: bold; margin-right: 1rem;">📞 9522937758</a>
+                    <a href="https://whatsapp.com/channel/0029Vb7OfVi11ulIUYhVAe1s" style="color: #25D366; font-weight: bold;" target="_blank">💬 WhatsApp</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="products">
+        <h2 class="section-title">Featured Products</h2>
+        <div class="products-grid">
+            <div class="product-card">
+                <div class="product-img">💻</div>
+                <div class="product-info">
+                    <h3>Dell Inspiron 15</h3>
+                    <div class="product-price">₹45,999</div>
+                    <p>i5, 8GB RAM, 512GB SSD</p>
+                    <div style="margin-top: 1rem;">
+                        <a href="tel:+919522937758" style="color: #667eea; font-weight: bold; font-size: 0.9rem;">📞 Order Now</a>
+                    </div>
+                </div>
+            </div>
+            <!-- Add more products similarly -->
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <h2>Connect With Us</h2>
+        <div class="contact-info">
+            <div class="contact-phone">📞 9522937758</div>
+            <p><strong>Call Anytime!</strong> We're here 24/7 for your laptop needs.</p>
+        </div>
+        
+        <div class="social-links">
+            <a href="https://whatsapp.com/channel/0029Vb7OfVi11ulIUYhVAe1s" class="whatsapp-btn" style="padding: 1rem 2rem; font-size: 1.1rem;" target="_blank">
+                💬 Follow WhatsApp Channel
+            </a>
+            <a href="https://www.instagram.com/ahirwarl.aptop?igsh=a2lhdmg4bHQ1MjJn" class="insta-btn" style="padding: 1rem 2rem; font-size: 1.1rem;" target="_blank">
+                📸 Instagram
+            </a>
+        </div>
+
+        <form>
+            <input type="text" placeholder="Your Name" required>
+            <input type="tel" placeholder="Your Phone Number" required>
+            <input type="email" placeholder="Your Email">
+            <textarea rows="5" placeholder="Tell us about your laptop issue..." required></textarea>
+            <button type="submit" class="cta-btn" style="background: #ff6b6b; color: white; border: none; padding: 1rem; font-size: 1.1rem; border-radius: 10px; cursor: pointer;">Send Request</button>
+        </form>
+    </section>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://whatsapp.com/channel/0029Vb7OfVi11ulIUYhVAe1s" class="whatsapp-float" target="_blank" title="Follow Ahirwar Laptop on WhatsApp">
+        💬
+    </a>
+
+    <!-- Footer -->
+    <footer style="background: #333; color: white; text-align: center; padding: 2rem;">
+        <div style="font-size: 1.3rem; margin-bottom: 1rem;">
+            📞 <a href="tel:+919522937758" style="color: #ff6b6b; text-decoration: none; font-weight: bold;">9522937758</a>
+        </div>
+        <div style="margin-bottom: 1rem;">
+            💬 <a href="https://whatsapp.com/channel/0029Vb7OfVi11ulIUYhVAe1s" style="color: #25D366; text-decoration:
